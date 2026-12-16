@@ -12,6 +12,38 @@ export const PLACEHOLDER = {
     reviewText: "[Full review text from Practo]",
   } as const;
   
+  /**
+   * Picture slots. `src: null` shows a labelled placeholder box.
+   * To use a real or dummy picture later, put the file in public/images
+   * and set src, for example "/images/dr-kumar.jpg". Nothing else changes.
+   */
+  export type PhotoSlot = {
+    label: string;
+    ratio: string; // CSS aspect ratio, width / height
+    src: string | null;
+  };
+  
+  const heroPhotoColumns: PhotoSlot[][] = [
+    [
+      { label: "Dr. Kumar", ratio: "3 / 4", src: "/images/dr_kumar.jpg" },
+      { label: "Avnee's Dental Clinic", ratio: "1 / 1", src: null },
+      { label: "Patient smile", ratio: "4 / 5", src: null },
+      { label: "Treatment room", ratio: "3 / 4", src: null },
+    ],
+    [
+      { label: "The Tooth Story", ratio: "4 / 5", src: null },
+      { label: "Dr. Kumar with a patient", ratio: "3 / 4", src: null },
+      { label: "Clinic reception", ratio: "1 / 1", src: null },
+      { label: "Patient", ratio: "4 / 5", src: null },
+    ],
+    [
+      { label: "Patient", ratio: "1 / 1", src: null },
+      { label: "Dr. Kumar at work", ratio: "3 / 4", src: null },
+      { label: "Clinic exterior", ratio: "4 / 5", src: null },
+      { label: "Happy patient", ratio: "1 / 1", src: null },
+    ],
+  ];
+  
   export const site = {
     doctor: {
       name: "Dr. Annu Kumar",
@@ -38,6 +70,8 @@ export const PLACEHOLDER = {
     links: {
       practoProfile: "https://www.practo.com/bangalore/doctor/annu-kumar-dentist",
     },
+  
+    heroPhotoColumns,
   
     education: [
       { degree: "BDS", institution: "Bapuji College, Davanagere", year: 2017 },

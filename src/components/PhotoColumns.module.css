@@ -1,0 +1,81 @@
+.frame {
+    --frame-height: 600px;
+    --gap: 14px;
+    position: relative;
+    height: var(--frame-height);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--gap);
+    align-items: start;
+  }
+  
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+  }
+  
+  /* Moves up, then back down, very slowly */
+  .up {
+    animation: driftUp 28s ease-in-out infinite alternate;
+  }
+  
+  /* Starts at the bottom and moves the opposite way */
+  .down {
+    transform: translateY(calc(-100% + var(--frame-height)));
+    animation: driftDown 28s ease-in-out infinite alternate;
+  }
+  
+  @keyframes driftUp {
+    to {
+      transform: translateY(calc(-100% + var(--frame-height)));
+    }
+  }
+  
+  @keyframes driftDown {
+    to {
+      transform: translateY(0);
+    }
+  }
+  
+  /* White fade at the top and bottom edges */
+  .fadeTop,
+  .fadeBottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 64px;
+    pointer-events: none;
+  }
+  
+  .fadeTop {
+    top: 0;
+    background: linear-gradient(var(--color-white), rgba(255, 255, 255, 0));
+  }
+  
+  .fadeBottom {
+    bottom: 0;
+    background: linear-gradient(rgba(255, 255, 255, 0), var(--color-white));
+  }
+  
+  /* Visitors who turn animations off see a still picture */
+  @media (prefers-reduced-motion: reduce) {
+    .up,
+    .down {
+      animation: none;
+      transform: none;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .frame {
+      --frame-height: 440px;
+      --gap: 10px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  
+    .hideOnMobile {
+      display: none;
+    }
+  }

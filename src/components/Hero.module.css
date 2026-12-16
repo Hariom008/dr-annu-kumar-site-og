@@ -1,0 +1,245 @@
+.hero {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 72px 48px 96px;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-rows: auto auto;
+    align-content: center;
+    column-gap: 72px;
+    row-gap: 28px;
+    align-items: start;
+  }
+  
+  .intro {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-self: end;
+  }
+  
+  .media {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+  
+  .proof {
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  
+  /* If there are no photos yet, let the text use the full width */
+  .hero:not(:has(.media)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero:not(:has(.media)) .intro,
+  .hero:not(:has(.media)) .proof {
+    grid-column: 1;
+  }
+  
+  /* ---------- Text ---------- */
+  .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.32em;
+    color: var(--color-navy);
+    overflow: hidden;
+  }
+  
+  .name {
+    font-weight: 300;
+    font-size: 112px;
+    line-height: 0.95;
+    letter-spacing: 0.01em;
+  }
+  
+  .line {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 8px;
+  }
+  
+  .surname {
+    font-style: italic;
+    color: var(--color-steel);
+  }
+  
+  .clip {
+    overflow: hidden;
+  }
+  
+  .title {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    letter-spacing: 0.3em;
+    line-height: 1.6;
+  }
+  
+  .qualification {
+    font-size: 15px;
+    letter-spacing: 0.03em;
+    color: var(--color-slate);
+  }
+  
+  /* Text slides up into place when the page loads */
+  .reveal {
+    display: block;
+    animation: reveal 1.3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  
+  @keyframes reveal {
+    from {
+      transform: translateY(105%);
+      opacity: 0;
+    }
+  }
+  
+  /* ---------- Stat and buttons ---------- */
+  .stat {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 0;
+    border-top: 1px solid var(--color-pale-blue);
+    border-bottom: 1px solid var(--color-pale-blue);
+  }
+  
+  .statNumber {
+    font-family: var(--font-heading);
+    font-size: 58px;
+    line-height: 1;
+    color: var(--color-steel);
+  }
+  
+  .statText {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  
+  .primaryButton,
+  .secondaryButton {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    letter-spacing: 0.24em;
+    text-decoration: none;
+    color: var(--color-white);
+    background: var(--color-navy);
+    border: 1px solid var(--color-navy);
+    padding: 19px 28px;
+    transition: opacity 0.2s;
+  }
+  
+  .secondaryButton {
+    background: transparent;
+    color: var(--color-navy);
+  }
+  
+  .primaryButton:hover,
+  .secondaryButton:hover {
+    opacity: 0.85;
+  }
+  
+  .desktopOnly {
+    display: inline;
+  }
+  
+  /* ---------- Mobile ---------- */
+  @media (max-width: 768px) {
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 20px;
+      padding: 36px 20px 48px;
+    }
+  
+    .intro,
+    .proof {
+      gap: 20px;
+    }
+  
+    /* Undo the desktop alignment so each block fills the full width */
+    .intro,
+    .media,
+    .proof {
+      align-self: stretch;
+    }
+  
+    .media {
+      margin-top: 8px;
+    }
+  
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.28em;
+    }
+  
+    .desktopOnly {
+      display: none;
+    }
+  
+    .name {
+      font-size: 76px;
+    }
+  
+    .line {
+      padding-bottom: 4px;
+    }
+  
+    .title {
+      font-size: 17px;
+      letter-spacing: 0.24em;
+    }
+  
+    .qualification {
+      font-size: 12px;
+      letter-spacing: 0;
+    }
+  
+    .stat {
+      gap: 14px;
+      padding: 16px 0;
+    }
+  
+    .statNumber {
+      font-size: 44px;
+    }
+  
+    .statText {
+      font-size: 12px;
+    }
+  
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+  
+    .primaryButton,
+    .secondaryButton {
+      height: 52px;
+      justify-content: center;
+      padding: 0;
+      font-size: 13px;
+      letter-spacing: 0.2em;
+    }
+  
+    /* The small icons are left out on mobile, as in the design */
+    .primaryButton svg,
+    .secondaryButton svg {
+      display: none;
+    }
+  }
