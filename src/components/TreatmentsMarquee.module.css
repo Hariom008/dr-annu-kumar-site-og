@@ -1,0 +1,52 @@
+.band {
+    background: var(--color-pale-blue);
+    color: var(--color-navy);
+    overflow: hidden;
+    padding: 22px 0;
+  }
+  
+  .track {
+    display: flex;
+    width: max-content;
+    font-family: var(--font-heading);
+    font-size: 26px;
+    letter-spacing: 0.18em;
+    white-space: nowrap;
+    animation: scroll 50s linear infinite;
+  }
+  
+  .copy {
+    padding-right: 48px;
+  }
+  
+  .dot {
+    margin: 0 0.9em;
+  }
+  
+  /* Moves left by exactly one copy, then starts over */
+  @keyframes scroll {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .track {
+      animation: none;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .band {
+      padding: 16px 0;
+    }
+  
+    .track {
+      font-size: 19px;
+      letter-spacing: 0.16em;
+    }
+  
+    .copy {
+      padding-right: 32px;
+    }
+  }
