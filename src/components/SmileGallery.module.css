@@ -1,0 +1,167 @@
+.section {
+    padding: 140px 0 120px;
+    text-align: center;
+  }
+  
+  .heading {
+    margin: 0 0 72px;
+    font-family: var(--font-heading);
+    font-weight: 300;
+    font-size: 88px;
+    letter-spacing: 0.2em;
+    line-height: 1;
+  }
+  
+  .track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    gap: 48px;
+  }
+  
+  .track::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .slide {
+    flex: 0 0 calc((100% - 96px) / 3);
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+  
+  .pair {
+    position: relative;
+    display: flex;
+  }
+  
+  .half {
+    position: relative;
+    width: 50%;
+    aspect-ratio: 4 / 5;
+    background: var(--color-pale-blue);
+    color: var(--color-navy);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  .placeholderLabel {
+    padding-bottom: 16px;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+  }
+  
+  .afterHalf {
+    position: relative;
+    width: 50%;
+    aspect-ratio: 4 / 5;
+    background: var(--color-cream);
+    border-left: 2px solid #fff;
+    color: var(--color-slate);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  .navButton {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.78);
+    color: var(--color-navy);
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  
+  .dots {
+    display: none;
+  }
+  
+  .dot,
+  .dotActive {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  
+  .dot {
+    background: var(--color-pale-blue);
+  }
+  
+  .dotActive {
+    background: var(--color-navy);
+  }
+  
+  .link {
+    display: inline-block;
+    margin-top: 56px;
+    color: var(--color-navy);
+    text-decoration: none;
+    font-family: var(--font-label);
+    font-size: 17px;
+    letter-spacing: 0.3em;
+    border-bottom: 1px solid var(--color-navy);
+    padding-bottom: 10px;
+  }
+  
+  @media (max-width: 768px) {
+    .section {
+      padding: 72px 0;
+    }
+  
+    .heading {
+      margin: 0 0 32px;
+      font-size: 46px;
+      letter-spacing: 0.16em;
+    }
+  
+    .track {
+      padding: 0 20px;
+      gap: 0;
+    }
+  
+    .slide {
+      flex: 0 0 100%;
+    }
+  
+    .half {
+      aspect-ratio: 3 / 4;
+    }
+  
+    .navButton {
+      width: 52px;
+      height: 52px;
+    }
+  
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin: 20px 0 28px;
+    }
+  
+    .link {
+      margin-top: 0;
+      font-size: 13px;
+    }
+  }

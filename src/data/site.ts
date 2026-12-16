@@ -50,6 +50,25 @@ export const PLACEHOLDER = {
     src: null,
   };
   
+  export type BeforeAfterSlot = { before: PhotoSlot; after: PhotoSlot };
+  
+  // Three before/after photo pairs for the smile gallery. Same placeholder
+  // pattern: src stays null until a real (or dummy) photo is added.
+  const smileGallery: BeforeAfterSlot[] = [
+    {
+      before: { label: "Before", ratio: "4 / 5", src: null },
+      after: { label: "After", ratio: "4 / 5", src: null },
+    },
+    {
+      before: { label: "Before", ratio: "4 / 5", src: null },
+      after: { label: "After", ratio: "4 / 5", src: null },
+    },
+    {
+      before: { label: "Before", ratio: "4 / 5", src: null },
+      after: { label: "After", ratio: "4 / 5", src: null },
+    },
+  ];
+  
   export const site = {
     doctor: {
       name: "Dr. Annu Kumar",
@@ -80,6 +99,7 @@ export const PLACEHOLDER = {
   
     heroPhotoColumns,
     aboutPortrait,
+    smileGallery,
   
     education: [
       { degree: "BDS", institution: "Bapuji College, Davanagere", year: 2017 },

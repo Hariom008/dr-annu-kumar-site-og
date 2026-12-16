@@ -4,6 +4,8 @@ import PhotoColumns from "@/components/PhotoColumns";
 import TreatmentsMarquee from "@/components/TreatmentsMarquee";
 import About from "@/components/About";
 import TreatmentsGrid from "@/components/TreatmentsGrid";
+import SmileGallery from "@/components/SmileGallery";
+
 
 export default function Home() {
   return (
@@ -16,6 +18,7 @@ export default function Home() {
         <TreatmentsMarquee />
         <About />
         <TreatmentsGrid />
+        <SmileGallery />
       </main>
     </>
   );
