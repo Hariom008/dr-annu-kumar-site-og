@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import PhotoColumns from "@/components/PhotoColumns";
 import TreatmentsMarquee from "@/components/TreatmentsMarquee";
 import About from "@/components/About";
+import TreatmentsGrid from "@/components/TreatmentsGrid";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
         </Hero>
         <TreatmentsMarquee />
         <About />
+        <TreatmentsGrid />
       </main>
     </>
   );
