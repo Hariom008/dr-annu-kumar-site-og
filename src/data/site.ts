@@ -1,0 +1,137 @@
+/**
+ * ALL clinic content lives in this one file.
+ * Components read from here and never contain hard-coded text.
+ * Rule: everything about the doctor comes from his Practo profile as-is.
+ * Anything not yet known stays as a clear placeholder. Nothing is invented.
+ */
+
+export const PLACEHOLDER = {
+    phone: "[PHONE]",
+    bio: "[Bio from Practo profile: full-mouth implant reconstruction, complete dentures and maxillofacial prosthesis. Paste the exact wording.]",
+    answer: "[Answer from Dr. Kumar]",
+    reviewText: "[Full review text from Practo]",
+  } as const;
+  
+  export const site = {
+    doctor: {
+      name: "Dr. Annu Kumar",
+      title: "Prosthodontist & Implantologist",
+      qualification: "BDS, MDS - Prosthodontist And Crown Bridge",
+      city: "Bangalore",
+      yearsExperience: 9,
+      recommendPercent: 100,
+      recommendCount: 21,
+      bio: PLACEHOLDER.bio,
+    },
+  
+    contact: {
+      phone: PLACEHOLDER.phone, // TODO: get from client
+      whatsapp: null as string | null, // TODO: get from client
+    },
+  
+    // One switch for all Practo links. When bookings move to this site,
+    // set this to false and the Practo buttons disappear everywhere.
+    features: {
+      showPractoBooking: true,
+    },
+  
+    links: {
+      practoProfile: "https://www.practo.com/bangalore/doctor/annu-kumar-dentist",
+    },
+  
+    education: [
+      { degree: "BDS", institution: "Bapuji College, Davanagere", year: 2017 },
+      {
+        degree: "MDS, Prosthodontist and Crown Bridge",
+        institution: "Maratha Mandals Dental College Research Centre",
+        year: 2022,
+      },
+    ],
+  
+    registration: {
+      number: "Reg. 41328 A",
+      council: "Karnataka State Dental Council",
+      year: 2022,
+    },
+  
+    memberships: ["Indian Prosthodontic Society"],
+  
+    experience: [
+      {
+        role: "Clinic In-Charge and Consultant",
+        place: "The Tooth Story",
+        years: "2022–2024",
+      },
+    ],
+  
+    treatments: [
+      "Implant Prosthesis",
+      "Implant Retained Dentures",
+      "BPS Dentures Fixing",
+      "Complete/Partial Dentures Fixing",
+      "Ceramic Veneers / Crowns",
+      "Fixed Prosthodontics",
+      "Cosmetic Veneers/Bonding",
+      "Maxillo Facial Prosthodontics",
+    ],
+  
+    // Hours copied exactly as shown on the design. TODO: confirm AM/PM with client.
+    clinics: [
+      {
+        id: "avnees-dental-clinic",
+        name: "Avnee's Dental Clinic",
+        rating: 5.0,
+        address: "Number 43/B, Nagondanahalli Main Road",
+        landmark: "Opposite M K Travels, Bangalore",
+        days: "Mon, Wed - Sun",
+        hours: "11:00 - 02:00 · 04:00 - 08:00",
+        consultationFee: 500,
+      },
+      {
+        id: "the-tooth-story",
+        name: "The Tooth Story",
+        rating: 4.5,
+        address: "6/6, Jayarama Reddy Building, 1st Floor, Hoodi Main Road",
+        landmark: "Next to Meghana Nursing Home, Bangalore",
+        days: "Mon",
+        hours: "01:00 - 02:00",
+        consultationFee: 700,
+      },
+    ],
+  
+    reviews: [
+      {
+        text: "The denture he made is of good quality and as good as my originals.",
+        name: "Malathi Shankar",
+        when: "2 years ago",
+      },
+      {
+        text: "His ability to make the patient comfortable is commendable.",
+        name: "S P Mohanty",
+        when: "2 years ago",
+      },
+      {
+        text: "Crown looks good and feel very comfortable just like my own tooth.",
+        name: "Sharu",
+        when: "2 years ago",
+      },
+      {
+        text: PLACEHOLDER.reviewText,
+        name: "Ramakrishnan Visveswaran",
+        when: "2 years ago",
+      },
+    ],
+  
+    faqs: [
+      { question: "Does getting an implant hurt?", answer: PLACEHOLDER.answer },
+      { question: "How long is recovery?", answer: PLACEHOLDER.answer },
+      { question: "What does an implant cost?", answer: PLACEHOLDER.answer },
+      { question: "How do I care for my dentures?", answer: PLACEHOLDER.answer },
+      {
+        question: "Are implants suitable for elderly patients?",
+        answer: PLACEHOLDER.answer,
+      },
+    ],
+  } as const;
+  
+  export type Site = typeof site;
