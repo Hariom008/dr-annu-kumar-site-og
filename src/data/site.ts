@@ -7,7 +7,6 @@
 
 export const PLACEHOLDER = {
     phone: "[PHONE]",
-    bio: "[Bio from Practo profile: full-mouth implant reconstruction, complete dentures and maxillofacial prosthesis. Paste the exact wording.]",
     answer: "[Answer from Dr. Kumar]",
     reviewText: "[Full review text from Practo]",
   } as const;
@@ -44,6 +43,13 @@ export const PLACEHOLDER = {
     ],
   ];
   
+  // The About section's single portrait. Same placeholder pattern as the hero photos.
+  const aboutPortrait: PhotoSlot = {
+    label: "Dr. Kumar portrait",
+    ratio: "3 / 4",
+    src: null,
+  };
+  
   export const site = {
     doctor: {
       name: "Dr. Annu Kumar",
@@ -53,7 +59,8 @@ export const PLACEHOLDER = {
       yearsExperience: 9,
       recommendPercent: 100,
       recommendCount: 21,
-      bio: PLACEHOLDER.bio,
+      bio:
+        "Dr. Annu Kumar holds a Bachelor of Dental Surgery (BDS) degree and a Master's degree (MDS) in Prosthodontics and Crown Bridge. His expertise lies in full mouth reconstruction using dental implants (commonly referred to as \"all-on-x\" procedures), complete dentures, and maxillofacial prosthesis. As an implantologist, he is adept at restoring smiles by seamlessly integrating dental implants into patients' oral structures. His patients often commend him for his gentle approach, empathy, and warm bedside manner.",
     },
   
     contact: {
@@ -72,6 +79,7 @@ export const PLACEHOLDER = {
     },
   
     heroPhotoColumns,
+    aboutPortrait,
   
     education: [
       { degree: "BDS", institution: "Bapuji College, Davanagere", year: 2017 },
