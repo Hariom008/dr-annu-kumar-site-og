@@ -1,0 +1,142 @@
+.section {
+    --navy: #2f4156;
+    --slate: #4e6876;
+    --steel: #567c8d;
+    --pale-blue: #c8d9e6;
+    --cream: #f5efeb;
+  
+    background: var(--cream);
+    padding: 120px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .heading {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 88px;
+    font-weight: 500;
+    color: var(--navy);
+    text-align: center;
+    margin: 0 0 64px;
+  }
+  
+  .track {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 40px;
+    max-width: 1000px;
+    width: 100%;
+  }
+  
+  .card {
+    background: #fff;
+    border: 1px solid var(--pale-blue);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .clinicTag {
+    align-self: flex-start;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--steel);
+  }
+  
+  .text {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--slate);
+    margin: 0;
+  }
+  
+  .meta {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+    margin: 0;
+  }
+  
+  .when {
+    font-weight: 400;
+    color: var(--steel);
+  }
+  
+  .dots {
+    display: flex;
+    gap: 8px;
+    margin-top: 32px;
+  }
+  
+  .dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: var(--pale-blue);
+    cursor: pointer;
+  }
+  
+  .dotActive {
+    background: var(--navy);
+  }
+  
+  .links {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+  }
+  
+  .link {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--navy);
+    text-decoration: none;
+    border-bottom: 1px solid var(--navy);
+    padding-bottom: 2px;
+  }
+  
+  @media (max-width: 768px) {
+    .section {
+      padding: 64px 20px;
+    }
+  
+    .heading {
+      font-size: 48px;
+      margin-bottom: 32px;
+    }
+  
+    .track {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .card {
+      padding: 20px;
+    }
+  
+    .text {
+      font-size: 15px;
+    }
+  
+    .meta {
+      font-size: 13px;
+    }
+  
+    .links {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+  }

@@ -5,6 +5,10 @@ import TreatmentsMarquee from "@/components/TreatmentsMarquee";
 import About from "@/components/About";
 import TreatmentsGrid from "@/components/TreatmentsGrid";
 import SmileGallery from "@/components/SmileGallery";
+import Clinics from "@/components/Clinics";
+import Reviews from "@/components/Reviews";
+
+
 
 
 export default function Home() {
@@ -19,6 +23,8 @@ export default function Home() {
         <About />
         <TreatmentsGrid />
         <SmileGallery />
+        <Clinics /> 
+        <Reviews />
       </main>
     </>
   );
