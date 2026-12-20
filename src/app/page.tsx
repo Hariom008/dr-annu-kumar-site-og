@@ -7,6 +7,11 @@ import TreatmentsGrid from "@/components/TreatmentsGrid";
 import SmileGallery from "@/components/SmileGallery";
 import Clinics from "@/components/Clinics";
 import Reviews from "@/components/Reviews";
+import Faq from "@/components/Faq";
+import BookingForm from "@/components/BookingForm";
+import Footer from "@/components/Footer";
+
+
 
 
 
@@ -25,6 +30,9 @@ export default function Home() {
         <SmileGallery />
         <Clinics /> 
         <Reviews />
+        <Faq />
+        <BookingForm />
+        <Footer />
       </main>
     </>
   );

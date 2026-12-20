@@ -25,21 +25,21 @@ export type PhotoSlot = {
 const heroPhotoColumns: PhotoSlot[][] = [
   [
     { label: "Dr. Kumar", ratio: "3 / 4", src: "/images/dr_kumar.jpg" },
-    { label: "Avnee's Dental Clinic", ratio: "1 / 1", src: null },
-    { label: "Patient smile", ratio: "4 / 5", src: null },
-    { label: "Treatment room", ratio: "3 / 4", src: null },
+    { label: "Avnee's Dental Clinic", ratio: "1 / 1", src: "/images/avnees_clinic.jpeg" },
+    { label: "Patient smile", ratio: "4 / 5", src: "/images/patient_smile.jpeg" },
+    { label: "Treatment room", ratio: "3 / 4", src: "/images/treatment_room.jpeg" },
   ],
   [
-    { label: "The Tooth Story", ratio: "4 / 5", src: null },
-    { label: "Dr. Kumar with a patient", ratio: "3 / 4", src: null },
-    { label: "Clinic reception", ratio: "1 / 1", src: null },
-    { label: "Patient", ratio: "4 / 5", src: null },
+    { label: "The Tooth Story", ratio: "4 / 5", src: "/images/tooth_story.jpeg" },
+    { label: "Dr. Kumar with a patient", ratio: "3 / 4", src: "/images/dr_kumar_with_patient.jpeg" },
+    { label: "Clinic reception", ratio: "1 / 1", src: "/images/clinic_reception.jpeg" },
+    { label: "Patient", ratio: "4 / 5", src: "/images/patient_2.jpeg" },
   ],
   [
-    { label: "Patient", ratio: "1 / 1", src: null },
-    { label: "Dr. Kumar at work", ratio: "3 / 4", src: null },
-    { label: "Clinic exterior", ratio: "4 / 5", src: null },
-    { label: "Happy patient", ratio: "1 / 1", src: null },
+    { label: "Patient", ratio: "1 / 1", src: "/images/patient_3.jpeg" },
+    { label: "Dr. Kumar at work", ratio: "3 / 4", src: "/images/dr_kumar_at_work.jpeg" },
+    { label: "Clinic exterior", ratio: "4 / 5", src: "/images/clinic_exterior.jpeg" },
+    { label: "Happy patient", ratio: "1 / 1", src: "/images/happy_patient.jpeg" },
   ],
 ];
 
@@ -47,7 +47,7 @@ const heroPhotoColumns: PhotoSlot[][] = [
 const aboutPortrait: PhotoSlot = {
   label: "Dr. Kumar portrait",
   ratio: "3 / 4",
-  src: null,
+  src: "/images/dr_kumar_portrait.jpeg",
 };
 
 export type BeforeAfterSlot = { before: PhotoSlot; after: PhotoSlot };
