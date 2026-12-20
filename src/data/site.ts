@@ -24,7 +24,7 @@ export type PhotoSlot = {
 
 const heroPhotoColumns: PhotoSlot[][] = [
   [
-    { label: "Dr. Kumar", ratio: "3 / 4", src: "/images/dr_kumar.jpg" },
+    { label: "Dr. Kumar", ratio: "3 / 4", src: "/images/dr_kumar.jpeg" },
     { label: "Avnee's Dental Clinic", ratio: "1 / 1", src: "/images/avnees_clinic.jpeg" },
     { label: "Patient smile", ratio: "4 / 5", src: "/images/patient_smile.jpeg" },
     { label: "Treatment room", ratio: "3 / 4", src: "/images/treatment_room.jpeg" },
@@ -70,6 +70,7 @@ const smileGallery: BeforeAfterSlot[] = [
 ];
 
 export const site = {
+  copyrightYear: 2026,
   doctor: {
     name: "Dr. Annu Kumar",
     title: "Prosthodontist & Implantologist",
